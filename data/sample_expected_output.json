@@ -1,0 +1,61 @@
+{
+  "results": [
+    {
+      "index": 0,
+      "command": "ADD_CONNECTION",
+      "status": "success",
+      "result": {
+        "connection_id": "DEMO-001",
+        "consumer_name": "Asha Kumar",
+        "address": "12 Example Road",
+        "category": "DOMESTIC",
+        "meter_id": "MTR-DEMO-001",
+        "pipe_size_mm": 15,
+        "sewerage_connected": 1,
+        "borewell": 0,
+        "rwh_installed": 1,
+        "flat_count": 1,
+        "bulk_contract_quantity": "0"
+      }
+    },
+    {
+      "index": 1,
+      "command": "RECORD_READING",
+      "status": "success",
+      "result": {
+        "id": 1,
+        "connection_id": "DEMO-001",
+        "billing_month": "2026-01",
+        "meter_reading": "8.6",
+        "consumption": "8.6",
+        "billed_kilolitres": 8,
+        "fractional_carry": "0.6",
+        "remark": "NORMAL",
+        "flags": "[]"
+      }
+    },
+    {
+      "index": 2,
+      "command": "GENERATE_BILL",
+      "status": "success",
+      "result": {
+        "id": 1,
+        "connection_id": "DEMO-001",
+        "billing_month": "2026-01",
+        "consumption": "8",
+        "billed_kilolitres": 8,
+        "carry_forward": "0.6",
+        "water_charge": "100.00",
+        "sewerage_charge": "25.00",
+        "borewell_charge": "0.00",
+        "sanitary_cess": "12",
+        "rwh_rebate": "5.00",
+        "anomaly_penalty": "0.00",
+        "total": "132.00",
+        "details": "{\"actual_consumption\": \"8.6\", \"anomaly_penalty\": \"0.00\", \"apartment\": true, \"billable_consumption\": \"8\", \"borewell_charge\": \"0.00\", \"consumption_per_flat\": \"8\", \"effective_category\": \"DOMESTIC\", \"flags\": [], \"remark\": \"NORMAL\", \"rwh_rebate\": \"5.00\", \"sanitary_cess\": \"12\", \"sewerage_charge\": \"25.00\", \"slab_water_charge\": \"56.00\", \"total\": \"132.00\", \"water_charge\": \"100.00\"}"
+      }
+    }
+  ],
+  "success_count": 3,
+  "error_count": 0
+}

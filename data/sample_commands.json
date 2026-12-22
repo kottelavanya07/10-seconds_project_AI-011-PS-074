@@ -1,0 +1,35 @@
+{
+  "commands": [
+    {
+      "command": "ADD_CONNECTION",
+      "data": {
+        "connection_id": "DEMO-001",
+        "consumer_name": "Asha Kumar",
+        "address": "12 Example Road",
+        "category": "DOMESTIC",
+        "meter_id": "MTR-DEMO-001",
+        "pipe_size_mm": 15,
+        "sewerage_connected": true,
+        "borewell": false,
+        "rwh_installed": true,
+        "flat_count": 1
+      }
+    },
+    {
+      "command": "RECORD_READING",
+      "data": {
+        "connection_id": "DEMO-001",
+        "billing_month": "2026-01",
+        "meter_reading": "8.6",
+        "remark": "NORMAL"
+      }
+    },
+    {
+      "command": "GENERATE_BILL",
+      "data": {
+        "connection_id": "DEMO-001",
+        "billing_month": "2026-01"
+      }
+    }
+  ]
+}
